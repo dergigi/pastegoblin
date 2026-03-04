@@ -44,7 +44,7 @@ export default function Home() {
           pastegoblin
         </h1>
         <p className="mt-1 text-sm text-zinc-400">
-          Pastes self-destruct after 21 minutes.
+          Keep for 21 minutes, or more.
         </p>
       </div>
 
